@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=I+have+become+a+coder,;+the+untoucher+of+grass;+;CSS+is+the+death+valley,;Bootstrap+is+the+promised+land;+;Better+Call+Docs!&duration=3000)](https://git.io/typing-svg)
 # Yo, I'm ErMichele
 I'm a 16 year old italian student and this are my *perfect*, *wonderful* and totally not **stupid** github account!
-## My Personal favourite projects that i built yet
+## My best works I suppose
 ![GitHub Stats](https://github-readme-stats.vercel.app/api/pin/?username=ErMichele&repo=ermichele.github.io&theme=github_dark)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api/pin/?username=ErMichele&repo=ToPlanBlock&theme=github_dark)
 
